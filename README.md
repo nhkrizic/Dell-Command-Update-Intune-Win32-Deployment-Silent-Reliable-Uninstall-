@@ -1,8 +1,8 @@
 # 📦 Dell Command Update – Intune Win32 Deployment (Silent + Reliable Uninstall)
 
-<https://img.shields.io/badge/PowerShell-5%2B-5391FE?logo=powershell&logoColor=white](https://learn.microsoft.com/powershell/)>
-<https://img.shields.io/badge/Microsoft%20Intune-Win32-blue?logo=microsoft](https://learn.microsoft.com/intune/)>
-<https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows](https://learn.microsoft.com/windows/)>
+[![PowerShell](https://img.shields.io/badge/PowerShell-7%2B-5391FE?logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
+[![Microsoft Intune](https://img.shields.io/badge/Microsoft%20Intune-Win32-blue?logo=microsoft)](https://learn.microsoft.com/intune/)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows)](https://learn.microsoft.com/en-us/windows/)
 
 ## Why this approach?
 
@@ -125,6 +125,6 @@ Dieses Repo enthält:
 
 ## License
 
-Released under the **MIT License**. See ./LICENSE.
+Released under the **MIT License**. See [LICENSE](./LICENSE).
 
 ***
