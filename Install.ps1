@@ -1,0 +1,1 @@
+﻿Start-Process "Dell-Command-Update-Application_KVP0K_WIN64_5.6.0_A00.EXE" -ArgumentList "/S" -Wait -WindowStyle Hidden
